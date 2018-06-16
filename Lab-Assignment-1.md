@@ -54,6 +54,8 @@ Output:<br>
 Code snippets:<br>
 
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%201/Documentation/Outputs/code51.png"><br>
+
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%201/Documentation/Outputs/code52.png"><br>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%201/Documentation/Outputs/program5_output1.png"><br>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%201/Documentation/Outputs/program5_output2.png"><br>
 
