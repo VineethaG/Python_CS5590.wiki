@@ -26,7 +26,7 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <h3>Code Snippet:</h3>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_code_ss.png">
 <h3>Output:</h3>
-<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_op_ss.png"> 
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_code_ss.png"> 
 <img src="<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_op_ss.png"> 
 <h3>Approach:</h3>
 <h4 align="justify">Iris data set is chosen from scikit learn. Partitioned the data as 80% train data and 20% test data. Applied linear kernel and RBF kernel classification. Trained the model using both linear and RBF and then predicted the test values based on training models. Accuracy is calculated.</h4>
