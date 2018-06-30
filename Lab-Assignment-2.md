@@ -1,7 +1,7 @@
 <html>
 <h1 align="center">Python Lab Assignment-2</h1>
 <pre>Team ID: 12
-Team Member 1: Vineetha Gummadi, Class ID: 10,
+Team Member 1: Vineetha Gummadi, Class ID: 10
 Team Member 2: Amulya Kasaraneni, Class ID: 14
 </pre>
 <h2>Objective:</h2> 
