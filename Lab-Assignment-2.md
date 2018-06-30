@@ -52,6 +52,12 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <h3>Approach:</h3>
 <h4 align="justify">KNN is supervised learning algorithms. The accuracy depends on the k value. A small value for K provides the most flexible fit. The boundary becomes smoother with increasing value of K. Below is the accuracy curve for k range 1-50. From the below graph we can say that the optimal k value is in range of 5-25. Therefore we can find the best k value by validate error curve.</h4>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/Figure_1.png">
+<h4>References: </h4>
+<a href="http://scikit-learn.org">
+<p href="https://www.kdnuggets.com/2016/06/select-support-vector-machine-kernels.html">
+<p href="http://scikit-learn.org/stable/auto_examples/svm/plot_iris.html">
+<p href="https://stackoverflow.com">
+
 
 
 
