@@ -8,7 +8,7 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <ul><li>To predict the model using Linear Discriminant Analysis and differentiating Logistic Regression and Linear 
      Discriminant Analysis. </li>
 <li>To implement SVM classification with Linear kernel and RBF kernel methods</li></p>
-<li>To implement lemmatization and bigram on sentences using NLTK</li>
+<li>To implement lemmatization and bigram on text using NLTK</li>
 <li>To apply K nearest neighbor algorithm(KNN) and analyze the accuracy with change of amount of K </li></ul>
 
 <h2>Task 1: Linear Discriminant Analysis:</h2>
@@ -39,7 +39,7 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/ques3_code_ss.png">
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/ques3_code2_ss.png">
 <h3>Approach:</h3> 
-<h4 align="justify">Imported the required resources from NLTK to perform NLP operations. Read the input text from file ‘input.txt’. For lemmatizing, tokenize the text into words and then apply lemmatize on each word. Applied the bigram on the input text. Calculated the bigram frequency using Counter() function. Top five bigrams are retrieved using most_common(). To retrieve sentences with most repeated bigrams , list if the word from most repeated bigrams  present in for each sentence in sentence tokenizer then those sentences are concatenated.</h4>
+<h4 align="justify">Imported the required resources from NLTK to perform NLP operations. Read the input text from file ‘input.txt’. For lemmatizing, tokenize the text into words and then apply lemmatize on each word. Applied the bigram on the input text. Calculated the bigram frequency using Counter() function. Top five bigrams are retrieved using most_common(). To retrieve sentences with most repeated bigrams list, if the word from most repeated bigrams  present in for each sentence in sentence tokenizer then those sentences are concatenated.</h4>
 <h3>Output: </h3>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Lab%20Assignment%202/Documentation/Screen%20Shots/ques3_op_ss.png">
 
