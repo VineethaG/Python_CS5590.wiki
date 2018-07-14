@@ -101,14 +101,14 @@ Average loss at step  3000 :  43.06332559394836
 <h3>We observed that with increase in vocabulary size loss is increasing. With Vocabulary size: 10000, loss is 43.06 whereas with the same set of hyper parameters with vocabulary size: 5000, loss is 26.5. With increase in learning rate and increase in window size the loss is increasing. </h3>
 <h4>Tensor Graph:</h4>
 </img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_tensorgraph.png">
-<h4>Datasets:</h4><h3>  http://mattmahoney.net/dc/enwik9.zip</h3>
+<h2>Datasets:</h2><h3>  http://mattmahoney.net/dc/enwik9.zip</h3>
 
-<h4>Conclusion:</h4><h3> Therefore we have observed the outputs by changing the hyper parameters for both logistic regression and word embedding. Plotted the tensor flow graph in tensor board.<h3>
+<h2>Conclusion:</h2><h3> Therefore we have observed the outputs by changing the hyper parameters for both logistic regression and word embedding. Plotted the tensor flow graph in tensor board.<h3>
 
 
-<h4>References: </h4>
-<p><a href="https://www.kaggle.com/autuanliuyc/logistic-regression-with-tensorflow"</a>.</p>
-<p><a href="http://mattmahoney.net/dc/textdata.html"> https://www.kdnuggets.com/2016/06/select-support-vector-machine-kernels.html</a></p>
+<h2>References:</h2>
+<p><a href="https://www.kaggle.com/autuanliuyc/logistic-regression-with-tensorflow"</a>https://www.kaggle.com/autuanliuyc/logistic-regression-with-tensorflow</p>
+<p><a href="http://mattmahoney.net/dc/textdata.html">href="http://mattmahoney.net/dc/textdata.html </a></p>
 <p><a href="https://stackoverflow.com"> https://stackoverflow.com</a></p>
 
 </html>
