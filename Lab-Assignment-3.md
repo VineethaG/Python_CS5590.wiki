@@ -103,7 +103,7 @@ Average loss at step  3000 :  43.06332559394836
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_tensorgraph.png">
 <h2>Datasets:</h2><h3>  http://mattmahoney.net/dc/enwik9.zip</h3>
 
-<h2>Conclusion:</h2><h3> Therefore we have observed the outputs by changing the hyper parameters for both logistic regression and word embedding. Plotted the tensor flow graph in tensor board.<h3>
+<h2>Conclusion:</h2><h3> Therefore, we have observed the outputs by changing the hyper parameters for both logistic regression and word embedding. Plotted the tensor flow graph in tensor board.<h3>
 
 
 <h2>References:</h2>
