@@ -62,11 +62,11 @@ epoch:  250 loss: 0.216514 train_acc: 1.000000 test_acc: 1.000000
 </br>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_code3.png">
 
-<h3>Approach:</h3>
-<h4 align="justify">We have taken English Wikipedia dataset enwik9 (http://mattmahoney.net/dc/enwik9.zip) of size 1,000,000,000 bytes. In the above code we considered only 10000 bytes. We have calculated the Average loss for different step sizes, Learning rate, window size, embedding size, vocabulary size, number of iterations.</h4>
+<h2>Approach:</h2>
+<h4 align="justify" >We have taken English Wikipedia dataset enwik9 (http://mattmahoney.net/dc/enwik9.zip) of size 1,000,000,000 bytes. In the above code we considered only 10000 bytes. We have calculated the Average loss for different step sizes, Learning rate, window size, embedding size, vocabulary size, number of iterations. </h4>
 	
-<h4>Observations:</h4>
-<h4>Hyperparameters Sets:</h4>
+<h2>Observations:</h2>
+<h2>Hyperparameters Sets:</h2>
 <pre>
 Set 1: 
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_set1.png">
