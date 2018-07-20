@@ -93,6 +93,6 @@ test accuracy 0.1146</pre>
 
 <p>Tensor Flow Gragh for FAshion dataset:</p>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/tensorflow.png">
-<>img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/tensorflow1.png">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/tensorflow1.png">
 
 </html>
