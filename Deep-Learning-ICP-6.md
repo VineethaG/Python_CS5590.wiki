@@ -88,10 +88,10 @@ Final layer: 128
 test accuracy 0.1146</pre>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/ot8.png">
 
-<p>Final Observations</p>
+<h3>Final Observations</h3>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/fot.png">
 
-<p>Tensor Flow Gragh for FAshion dataset:</p>
+<h3>Tensor Flow Gragh for Fashion dataset:</h3>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/tensorflow.png">
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/tensorflow1.png">
 
