@@ -35,7 +35,7 @@ Layer 2 filter size: 36
 Final layer: 128
 test accuracy 0.8994
 </pre>
-<img src=" https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/ot2.png">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearningICP6/images/ot2.png">
 <pre>
 Fashion dataset: Gradient Descent optimizer
 Layer 1 filter size: 32
