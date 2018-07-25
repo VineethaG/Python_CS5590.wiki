@@ -64,6 +64,6 @@ Run on command line.
 5 words: i happened to find it
 i happened to find it up! - but comfortable in to dress that the top half had comfortable directly the zipper half had comfortable directly the zipper half had comfortable directly 
 </pre>
-<h4>Observation:</h4>
-<h3>We observed that accuracy is more with two stack. With two stack accuracy is 78.60 whereas with one stack is 68.40</h3>
+<h3>Observation:</h3>
+<h2>We observed that accuracy is more with two stack. With two stack accuracy is 78.60% whereas with one stack is 68.40%</h2>
 </html>
