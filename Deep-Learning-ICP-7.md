@@ -23,12 +23,12 @@ Class ID: 14, Amulya Kasaraneni.
 <h3>One Stack LSTM</h3>
 <b> rnn_cell = rnn.BasicLSTMCell(n_hidden)</b>
 <h3>Below are tensor, loss & accuracy graphs</h3>
-<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/l1_gragh1.png">
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/l1_gragh.png">
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/l1_gragh2.png">
 <h3>TwoStack LSTM</h3>
 <b> rnn_cell = rnn.MultiRNNCell([rnn.BasicLSTMCell(n_hidden),rnn.BasicLSTMCell(n_hidden)])</b>
 <h3>Below are tensor, loss & accuracy graphs</h3>
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/l1_gragh1.png">
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/l2_gragh.png">
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/l2_gragh2.png">
 <h4>Parameters</h4>
@@ -39,6 +39,7 @@ display_step = 1000
 n_input = 5
 # number of units in RNN cell
 n_hidden = 512</pre>
+<h3>One Stack LTSM:</h3>
 <pre>One Stack LTSM:
 Iter= 9000, Average Loss= 1.872751, Average Accuracy= 67.70%
 ['and', 'several', 'somewhat', 'cheap', '(net)'] - [over] vs [over]
@@ -50,6 +51,7 @@ Run on command line.
 5 words: i happened to find it
 i happened to find it in a store, and i'm glad i did a find it in and store, and i'm glad i did a find it in and store, and i'm glad i did a find
 </pre>
+<pre>Two Stack LTSM:</pre>
 <pre>
  Two Stack LTSM:
 Iter= 9000, Average Loss= 0.929461, Average Accuracy= 81.80%
