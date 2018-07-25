@@ -51,7 +51,7 @@ Run on command line.
 5 words: i happened to find it
 i happened to find it in a store, and i'm glad i did a find it in and store, and i'm glad i did a find it in and store, and i'm glad i did a find
 </pre>
-<pre>Two Stack LTSM:</pre>
+<h3>Two Stack LTSM:</h3>
 <pre>
  Two Stack LTSM:
 Iter= 9000, Average Loss= 0.929461, Average Accuracy= 81.80%
