@@ -7,8 +7,8 @@ Class ID: 14, Amulya Kasaraneni.
 </pre>
 <h2>Objective:</h2> 
 <ul>
-<li><h4>To work with different dataset</h4></li>
-<li><h4>To compare One stack LSTM & Two stack LSTM.<h4></li>
+<li><p>To work with different dataset</p></li>
+<li><p>To compare One stack LSTM & Two stack LSTM.</p></li>
 </ul>
 
 <h2>Task 1: Dataset:</h2>
