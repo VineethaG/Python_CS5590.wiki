@@ -14,7 +14,8 @@ Class ID: 14, Amulya Kasaraneni,
 <h2>Task 1: Dataset:</h2>
 <h3>Code Snippet for loading new dataset:</h3>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/dataset_code.png"></br>
-<a ref="https://www.kaggle.com/nicapotato/womens-ecommerce-clothing-reviews>"We used the Womens Clothing E-commerce Clothing Reviews Dataset</a>
+
+<a ref="https://www.kaggle.com/nicapotato/womens-ecommerce-clothing-reviews">We used the Womens Clothing E-commerce Clothing Reviews Dataset</a>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Deep%20Learning/DeepLearning_Lesson7/DeepLearning_Lesson7/sc/dataset.png"></br>
 </br>
 <p>Below are the observations for certain parameters</p>
