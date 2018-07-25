@@ -7,8 +7,8 @@ Class ID: 14, Amulya Kasaraneni.
 </pre>
 <h2>Objective:</h2> 
 <ul>
-<li>To work with different dataset</li>
-<li>To compare One stack LSTM & Two stack LSTM.</li>
+<li><h4>To work with different dataset</h4></li>
+<li><h4>To compare One stack LSTM & Two stack LSTM.<h4></li>
 </ul>
 
 <h2>Task 1: Dataset:</h2>
@@ -65,5 +65,5 @@ Run on command line.
 i happened to find it up! - but comfortable in to dress that the top half had comfortable directly the zipper half had comfortable directly the zipper half had comfortable directly 
 </pre>
 <h3>Observation:</h3>
-<h2>We observed that accuracy is more with two stack. With two stack accuracy is 78.60% whereas with one stack is 68.40%</h2>
+<h4>We observed that accuracy is more with two stack. With two stack accuracy is 78.60% whereas with one stack is 68.40%</h4>
 </html>
