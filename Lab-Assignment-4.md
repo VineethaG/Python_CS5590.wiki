@@ -59,12 +59,12 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <h3>Output</h3>
 <img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog4_1.png">
 <h4>Hyperparameters:</h4>
-<ul>Learning rate= 0.1
-Adam optimizer
-Epochs = 100
-Dropout probability = 0.5</ul>
+<ul><li>Learning rate= 0.1</li>
+<li>Adam optimizer</li>
+<li>Epochs = 100</li>
+<li>Dropout probability = 0.5</li></ul>
 
-<h3>Approach: </h4>
+<h4>Approach: </h4>
 <ul><li>CIFAR 10 dataset has 5 batches. We calculated loss and accuracy by considering single batch.</li>
 <li>Each batch contains the labels and images of airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck.</li>
 <li>Implemented the normalize function to take the image data and return the normalized Numpy array.</li>
