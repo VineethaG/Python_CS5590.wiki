@@ -16,32 +16,31 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <ul><li>Used polarity dataset with has  1000 positive and 1000 negative processed reviews on movies http://www.cs.cornell.edu/people/pabo/movie-review-data/ for both CNN & RNN for text classification.</li></ul>
 
 <h3>Code Snippet:</h3>
-<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog1_1.png"></br>
-<img src=""></br>
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog1_train_rnn_code.png"></br>
 <h3>CNN Model:</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog1_1.png">
 <h3>Output</h3>
-<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_code3.png">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog1_text_cnn_code2.png">
 <h3>Accuracy & Loss values by tuning the hyper parameters:</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog1_text_cnn_output2.png">
 <h3>tensor graph</h3>
-<img src="">
-<img src="">
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/text_CNN_tensor.png">
+
+
 <h3>Task 2: Implementing text classification using RNN model:<h3>
 <h3>Code Snippet:</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog2_train_rnn_code.png">
 <h3>RNN Model</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog2_text_rnn_code.png">
 <h3>Two stack LTSM:</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog2_text_rnn_code2.png">
 <h3>Output</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog2_text_rnn_output.png>
 <h3>Accuracy & Loss values by tuning the hyper parameters:</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog2_text_rnn_output2.png">
 <h3>Tensor graph</h3>
-<img src="">
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/Screenshot%20(18)%20(1).png">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/Screenshot%20(11).png">
 <h3>Task 3: Comparing the results of CNN & RNN models:</h3>
 <ul><li>We used polarity dataset with has  1000 positive and 1000 negative processed reviews on movies http://www.cs.cornell.edu/people/pabo/movie-review-data/ for both the models for text classification
 <li>We have tuned the hyperparameters to each model for text classification.</li>
@@ -56,9 +55,9 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <p>It consists of 60000 images and 10 classes i.e. 6000 images per class. There are 50000 train images and 10000 test images. Data set is divided into 5 training batches and 1 test batches each batch with 10000 images. </p> 
 
 <h3>Code Snippet:</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog3_code.png">
 <h3>Output</h3>
-<img src="">
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog4_1.png">
 <h4>Hyperparameters:</h4>
 <ul>Learning rate= 0.1
 Adam optimizer
