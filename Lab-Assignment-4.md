@@ -71,6 +71,7 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <li>Implemented the one hot encoding for preprocessing.</li>
 <li>Built the model: implemented the conv2d_maxpool function to apply the convolution, max pooling and then fully connected layer function.</li></ul>
 <h4>Google Drive Link:</h4><a href="https://drive.google.com/open?id=1lad9vvAfQpWP-9gYXVoXbq0ddG9ke3ld">https://drive.google.com/open?id=1lad9vvAfQpWP-9gYXVoXbq0ddG9ke3ld<a>
+<h4>Youtube Link:</h4><a href="https://www.youtube.com/watch?v=KU_cDNQn1K8">https://www.youtube.com/watch?v=KU_cDNQn1K8<a>
 
 
 </html>
