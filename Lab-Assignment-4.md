@@ -59,11 +59,11 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <img src="">
 <h3>Output</h3>
 <img src="">
-<p>Hyperparameters:
-•	Learning rate= 0.1
-•	Adam optimizer
-•	Epochs = 100
-•	Dropout probability = 0.5
+<h4>Hyperparameters:</h4>
+<ul>Learning rate= 0.1
+Adam optimizer
+Epochs = 100
+Dropout probability = 0.5</ul>
 
 Approach: 
 •	CIFAR 10 dataset has 5 batches. We calculated loss and accuracy by considering single batch.
