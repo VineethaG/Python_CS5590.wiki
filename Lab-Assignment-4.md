@@ -64,12 +64,12 @@ Adam optimizer
 Epochs = 100
 Dropout probability = 0.5</ul>
 
-Approach: 
-•	CIFAR 10 dataset has 5 batches. We calculated loss and accuracy by considering single batch.
-•	Each batch contains the labels and images of airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck.
-•	Implemented the normalize function to take the image data and return the normalized Numpy array
-•	 Implemented the one hot encoding for preprocessing.
-•	Built the model: implemented the conv2d_maxpool function to apply the convolution, max pooling and then fully connected layer function.</p>
+<h3>Approach: </h4>
+<ul><li>CIFAR 10 dataset has 5 batches. We calculated loss and accuracy by considering single batch.</li>
+<li>Each batch contains the labels and images of airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck.</li>
+<li>Implemented the normalize function to take the image data and return the normalized Numpy array.</li>
+<li>Implemented the one hot encoding for preprocessing.</li>
+<li>Built the model: implemented the conv2d_maxpool function to apply the convolution, max pooling and then fully connected layer function.</li></ul>
 
 
 
