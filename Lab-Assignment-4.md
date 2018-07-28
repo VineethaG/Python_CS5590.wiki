@@ -16,7 +16,7 @@ Team Member 2: Amulya Kasaraneni, Class ID: 14
 <ul><li>Used polarity dataset with has  1000 positive and 1000 negative processed reviews on movies http://www.cs.cornell.edu/people/pabo/movie-review-data/ for both CNN & RNN for text classification.</li></ul>
 
 <h3>Code Snippet:</h3>
-<img src=""></br>
+<img src="https://github.com/VineethaG/Python_CS5590/blob/master/Assignment%204_screenshots/prog1_1.png"></br>
 <img src=""></br>
 <h3>CNN Model:</h3>
 <img src="">
